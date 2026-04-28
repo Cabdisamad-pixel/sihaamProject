@@ -1,0 +1,70 @@
+body {
+    margin: 0;
+    font-family: Arial;
+    text-align: center;
+}
+
+.nav {
+    background-color: #222;
+    padding: 10px;
+}
+
+.nav img {
+    width: 110px;
+    margin: 5px;
+    transition: 0.3s;
+    border-radius: 10px;
+}
+
+.nav img:hover {
+    transform: scale(1.1);
+    opacity: 0.8;
+}
+
+h1 {
+    color: #333;
+    margin-top: 20px;
+}
+
+p {
+    color: #555;
+    font-size: 18px;
+}
+
+img {
+    width: 220px;
+    margin: 10px;
+    border-radius: 10px;
+}
+
+/* Background image page */
+.bg-image {
+    background-image: url('../images/bg.jpg');
+    background-size: cover;
+    background-position: center;
+    color: white;
+}
+
+/* Gradient page */
+.gradient {
+    background: linear-gradient(to right, #4facfe, #00f2fe);
+    height: 100vh;
+    color: white;
+}
+
+/* Lists */
+ul, ol {
+    display: inline-block;
+    text-align: left;
+    color: #333;
+}
+
+/* Video + Audio */
+video, audio {
+    margin: 15px;
+}
+
+/* Extra styling */
+div img {
+    border: 3px solid #ddd;
+}
